@@ -1,0 +1,6 @@
+{
+  "name": "Prompt Evaluation Framework",
+  "description": "An interactive prompt evaluation suite featuring model comparison, test runners for 20 predefined prompts, LLM-as-a-judge scoring rubrics, and detailed comparative analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
